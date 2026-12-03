@@ -3,6 +3,10 @@
 ## Unreleased
 - [plone61] aggiunto horse-with-no-namespace a requirements61.txt, come già per la 6.0 [mamico]
 - collective.regenv 1.0.0rc1 -> 1.0.0 [mamico]
+- design.plone.contenttypes 6.3.18 -> 6.4.0
+  - Modifiche strutturali al pacchetto
+  - @navigation and the navigation expander now extend the redturtle.volto Navigation, so they inherit its limits on expand.navigation.depth and on the navigation tree size. Requires redturtle.volto >= 5.10.1. [cekk]
+
 
 ## 20261125-01
 - brotli 1.0.9 -> 1.2.1 security [mamico]
