@@ -424,7 +424,7 @@ pytz==2026.6
 qrcode==8.0
 readme-renderer==44.0
 redturtle.auditlog==1.0.0
-redturtle.bandi==1.6.0
+redturtle.bandi==1.6.5
 redturtle.faq==1.0.2
 redturtle.filesretriever==1.0.4
 redturtle.pasldap==1.0.0a2
