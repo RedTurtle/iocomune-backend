@@ -3,6 +3,7 @@
 ## Unreleased
 - [plone61] aggiunto horse-with-no-namespace a requirements61.txt, come già per la 6.0 [mamico]
 - collective.regenv 1.0.0rc1 -> 1.0.0 [mamico]
+- redturtle.bandi 1.6.0 -> 1.6.5 [cekk]  
 - zope.index 5.2.1 -> 7.0: corregge il KeyError in OkapiIndex su Python >= 3.10 quando una parola compare in più di 10 documenti (https://github.com/zopefoundation/zope.index/pull/48, fix dalla 6.1). Rompeva le ricerche full-text dei soup, es. il dettaglio di @feedback per le pagine non-contenuto come /search in collective.feedback [cekk]
 
 ## 20261125-01
