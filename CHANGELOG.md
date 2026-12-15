@@ -8,7 +8,11 @@
   - @navigation and the navigation expander now extend the redturtle.volto Navigation, so they inherit its limits on expand.navigation.depth and on the navigation tree size. Requires redturtle.volto >= 5.10.1. [cekk]
 - redturtle.bandi 1.6.0 -> 1.6.5 [cekk]  
 - zope.index 5.2.1 -> 7.0: corregge il KeyError in OkapiIndex su Python >= 3.10 quando una parola compare in più di 10 documenti (https://github.com/zopefoundation/zope.index/pull/48, fix dalla 6.1). Rompeva le ricerche full-text dei soup, es. il dettaglio di @feedback per le pagine non-contenuto come /search in collective.feedback [cekk]
-- Aggiornate versioni per la hotfix 20261215: https://community.plone.org/t/plone-security-hotfix-20261215-anonymous-delete-and-rename-sandbox-escape-and-more/23379 [cekk]
+- Aggiornate versioni di Plone per la hotfix 20261215: https://community.plone.org/t/plone-security-hotfix-20261215-anonymous-delete-and-rename-sandbox-escape-and-more/23379 [cekk]
+- [plone62] => 6.2.3 -> 6.2.4 [cekk]
+- [plone61] => 6.1.6 -> 6.1.7 [cekk]
+- [plone60] => 6.0.16 -> 6.0.17 [cekk]
+- lxml-html-clean 0.4.6 -> 0.4.7 (CVE-2026-141555) e soupsieve 4.1.1 -> 4.1.4 su tutte le linee, come nella release 6.2.4 [cekk]
 
 
 ## 20261125-01
