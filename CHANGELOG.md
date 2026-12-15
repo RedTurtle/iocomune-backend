@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 20261215-01
 - [plone61] aggiunto horse-with-no-namespace a requirements61.txt, come già per la 6.0 [mamico]
 - collective.regenv 1.0.0rc1 -> 1.0.0 [mamico]
 - design.plone.contenttypes 6.3.18 -> 6.4.0
