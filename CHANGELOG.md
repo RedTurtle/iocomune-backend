@@ -1,5 +1,13 @@
 # Changelog
 
+## xxxxx
+- design.plone.policy 5.0.21 -> 5.1.1
+  - Override Plone language vocabularies to show the language code in the label, in the language controlpanel and in the content "language" field (moved from rer.agid.policy). [fedevancin]
+  - Clean disable_searchable_types in order to install design.plone.policy on Plone 6.1 and 6.2. [lucabel]
+  - Resize (max 1600px) and convert to WebP the base64 images stored inline in "testo_riquadro_immagine" and "alert" blocks, on save and with an upgrade step for existing contents, to reduce the page payload. [mamico]
+- experimental.noacquisition 1.1.0b1 -> 1.1.0b2
+  - support for plone62 [cekk]
+  
 ## 20261215-01
 - [plone61] aggiunto horse-with-no-namespace a requirements61.txt, come già per la 6.0 [mamico]
 - collective.regenv 1.0.0rc1 -> 1.0.0 [mamico]
