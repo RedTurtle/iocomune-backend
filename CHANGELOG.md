@@ -1,5 +1,9 @@
 # Changelog
 
+## xxxxx
+- redturtle.volto 5.10.2  -> 5.10.3
+    - Re-enabled patch to override keywords vocab. [daniele]
+
 ## 20261215-01
 - [plone61] aggiunto horse-with-no-namespace a requirements61.txt, come già per la 6.0 [mamico]
 - collective.regenv 1.0.0rc1 -> 1.0.0 [mamico]
