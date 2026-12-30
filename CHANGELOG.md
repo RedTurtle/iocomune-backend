@@ -1,6 +1,8 @@
 # Changelog
 
-## xxxxx
+## xxxxx
+- design.plone.contenttypes 6.4.0 -> 6.4.1
+  - Fix exports of collective.exportimport with blobs (as base64 data or blob paths): files and images were exported as download urls. Workaround until https://github.com/collective/collective.exportimport/pull/298 is released. [mamico]
 - design.plone.policy 5.0.21 -> 5.1.1
   - Override Plone language vocabularies to show the language code in the label, in the language controlpanel and in the content "language" field (moved from rer.agid.policy). [fedevancin]
   - Clean disable_searchable_types in order to install design.plone.policy on Plone 6.1 and 6.2. [lucabel]
